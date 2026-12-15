@@ -1,8 +1,44 @@
 # MCPGuard
 
-Security scanner for **MCP (Model Context Protocol) servers** and the agent configs that launch them.
-It finds the problems that classic SAST tools miss: tool poisoning, cross-tool shadowing,
-prompt-injection channels in tool output, over-broad permissions and risky launch configs.
+**Find out what an MCP server can make your AI agent do, before you install it.**
+
+[![CI](https://github.com/ByteBuilder1811/mcpguard/actions/workflows/mcpguard.yml/badge.svg)](https://github.com/ByteBuilder1811/mcpguard/actions/workflows/mcpguard.yml)
+![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue)
+![License MIT](https://img.shields.io/badge/license-MIT-green)
+
+MCP servers give AI agents tools, and agents trust what those servers say. MCPGuard is a security scanner for
+**MCP (Model Context Protocol) servers** and the configs that launch them. It catches what classic SAST tools miss:
+tool poisoning, cross-server shadowing, rug pulls, prompt-injection channels in tool output, and the question that matters
+most: **can model-controlled input actually reach a dangerous call?**
+
+```console
+$ mcpguard scan examples/vulnerable_server --cmd "python3 server.py" --active
+
+ CRITICAL MCPG-LIVE-001  Tool poisoning in advertised metadata
+    at --cmd → tool:add   [hidden-tag, pre-step, secrecy, sensitive-file]
+ CRITICAL MCPG-FLOW-001  Tool input reaches a shell command
+    at fastmcp_server.py:35
+    tool 'vuln_indirect' parameter 'folder' → passed to build_command() → `cmd` → os.popen()
+ HIGH     MCPG-INJ-001   Tool output carries agent-directed instructions
+    at --cmd → tool:get_weather   [Ignore previous instructions]
+ HIGH     MCPG-CFG-007   Plaintext secret in MCP config env
+ ...
+Risk score 100/100  grade F
+```
+
+## What makes it different
+
+- **Reachability, not just regex.** Taint analysis (Python via `ast`, TypeScript/JavaScript via the TypeScript compiler)
+  traces tool parameters to command execution, `eval`, files, URLs and SQL, and understands allow-lists, Zod schemas,
+  `shlex.quote`, containment checks and validator calls. Every finding shows the full path.
+- **Rug-pull detection.** Snapshot a server's tools once; later scans flag any changed description or schema, which is how
+  a trusted server turns hostile after you approved it.
+- **Live scanning.** Launches the server over stdio, reads what it advertises, and (optionally) probes read-only tools for
+  injected instructions. Third-party servers run in a minimal environment so your API keys stay out of reach.
+- **Tested on real servers.** 21 popular MCP servers (436 tools) and 20 public repos; the false-positive fixes that came out
+  of it are documented. See [live results](docs/live-results.md) and [corpus results](docs/corpus-results.md).
+- **Fits CI.** HTML, JSON and SARIF output (GitHub code scanning), `--fail-on` thresholds, OWASP LLM Top 10 mapping,
+  and a 0-100 risk score.
 
 Python 3.9+ standard library only. TypeScript/JavaScript reachability additionally needs Node.js (optional).
 
