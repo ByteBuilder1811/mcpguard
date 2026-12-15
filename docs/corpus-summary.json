@@ -1,0 +1,101 @@
+{
+  "repos_requested": 20,
+  "repos_scanned": 20,
+  "clone_failed": 0,
+  "repos_by_worst_severity": {
+    "high": 14,
+    "medium": 1,
+    "low": 2,
+    "none": 3
+  },
+  "rules": [
+    {
+      "rule_id": "MCPG-NET-001",
+      "title": "Binds to all network interfaces",
+      "severity": "low",
+      "repos_affected": 10,
+      "pct_repos": 50.0,
+      "total_hits": 18
+    },
+    {
+      "rule_id": "MCPG-EXEC-004",
+      "title": "Node child_process exec",
+      "severity": "high",
+      "repos_affected": 7,
+      "pct_repos": 35.0,
+      "total_hits": 51
+    },
+    {
+      "rule_id": "MCPG-POISON-001",
+      "title": "Possible tool poisoning: injects a mandatory pre-step for the model",
+      "severity": "medium",
+      "repos_affected": 5,
+      "pct_repos": 25.0,
+      "total_hits": 20
+    },
+    {
+      "rule_id": "MCPG-EXEC-001",
+      "title": "Shell execution with shell=True",
+      "severity": "high",
+      "repos_affected": 3,
+      "pct_repos": 15.0,
+      "total_hits": 3
+    },
+    {
+      "rule_id": "MCPG-CFG-005",
+      "title": "Unpinned package launched on every start",
+      "severity": "medium",
+      "repos_affected": 3,
+      "pct_repos": 15.0,
+      "total_hits": 10
+    },
+    {
+      "rule_id": "MCPG-EXEC-003",
+      "title": "Dynamic code evaluation (eval/exec)",
+      "severity": "high",
+      "repos_affected": 3,
+      "pct_repos": 15.0,
+      "total_hits": 7
+    },
+    {
+      "rule_id": "MCPG-SEC-001",
+      "title": "Hardcoded secret: Hardcoded credential",
+      "severity": "high",
+      "repos_affected": 3,
+      "pct_repos": 15.0,
+      "total_hits": 7
+    },
+    {
+      "rule_id": "MCPG-FLOW-004",
+      "title": "Tool input chooses a file path",
+      "severity": "medium",
+      "repos_affected": 2,
+      "pct_repos": 10.0,
+      "total_hits": 5
+    },
+    {
+      "rule_id": "MCPG-EXEC-002",
+      "title": "os.system call",
+      "severity": "high",
+      "repos_affected": 1,
+      "pct_repos": 5.0,
+      "total_hits": 9
+    },
+    {
+      "rule_id": "MCPG-DESER-001",
+      "title": "Unsafe pickle deserialisation",
+      "severity": "medium",
+      "repos_affected": 1,
+      "pct_repos": 5.0,
+      "total_hits": 2
+    },
+    {
+      "rule_id": "MCPG-FLOW-006",
+      "title": "Tool input reaches a SQL query string",
+      "severity": "high",
+      "repos_affected": 1,
+      "pct_repos": 5.0,
+      "total_hits": 2
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcpguard"
+version = "0.1.0"
+description = "Security scanner for MCP servers and AI-agent tool configurations"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+mcpguard = "mcpguard.cli:main"
+
+[tool.setuptools]
+packages = ["mcpguard", "mcpguard.tsflow"]
+
+[tool.setuptools.package-data]
+"mcpguard.tsflow" = ["analyze.js", "package.json"]

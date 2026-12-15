@@ -1,0 +1,21 @@
+# Public MCP server repositories (static analysis only; nothing is executed)
+https://github.com/modelcontextprotocol/servers
+https://github.com/modelcontextprotocol/python-sdk
+https://github.com/modelcontextprotocol/typescript-sdk
+https://github.com/microsoft/playwright-mcp
+https://github.com/upstash/context7
+https://github.com/makenotion/notion-mcp-server
+https://github.com/cloudflare/mcp-server-cloudflare
+https://github.com/wonderwhy-er/DesktopCommanderMCP
+https://github.com/executeautomation/mcp-playwright
+https://github.com/Flux159/mcp-server-kubernetes
+https://github.com/ahujasid/blender-mcp
+https://github.com/GLips/Figma-Context-MCP
+https://github.com/tumf/mcp-shell-server
+https://github.com/mark3labs/mcp-filesystem-server
+https://github.com/oraios/serena
+https://github.com/jlowin/fastmcp
+https://github.com/getsentry/sentry-mcp
+https://github.com/stripe/agent-toolkit
+https://github.com/supabase-community/supabase-mcp
+https://github.com/awslabs/mcp

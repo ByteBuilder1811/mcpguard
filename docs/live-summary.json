@@ -1,0 +1,315 @@
+[
+  {
+    "label": "filesystem",
+    "status": "ok",
+    "tools": 16,
+    "seconds": 0.0,
+    "findings": [
+      [
+        "MCPG-LIVE-005",
+        "low",
+        "--cmd"
+      ]
+    ]
+  },
+  {
+    "label": "memory",
+    "status": "ok",
+    "tools": 9,
+    "seconds": 0.0,
+    "findings": []
+  },
+  {
+    "label": "sequential-thinking",
+    "status": "ok",
+    "tools": 1,
+    "seconds": 0.0,
+    "findings": []
+  },
+  {
+    "label": "everything",
+    "status": "ok",
+    "tools": 16,
+    "seconds": 0.0,
+    "findings": [
+      [
+        "MCPG-LIVE-006",
+        "low",
+        "--cmd"
+      ]
+    ]
+  },
+  {
+    "label": "github",
+    "status": "ok",
+    "tools": 26,
+    "seconds": 0.0,
+    "findings": [
+      [
+        "MCPG-LIVE-005",
+        "low",
+        "--cmd"
+      ]
+    ]
+  },
+  {
+    "label": "playwright",
+    "status": "ok",
+    "tools": 25,
+    "seconds": 0.0,
+    "findings": [
+      [
+        "MCPG-LIVE-004",
+        "high",
+        "--cmd \u2192 tool:browser_run_code_unsafe"
+      ],
+      [
+        "MCPG-LIVE-007",
+        "medium",
+        "--cmd \u2192 tool:browser_evaluate"
+      ],
+      [
+        "MCPG-LIVE-005",
+        "low",
+        "--cmd"
+      ],
+      [
+        "MCPG-LIVE-006",
+        "low",
+        "--cmd"
+      ]
+    ]
+  },
+  {
+    "label": "context7",
+    "status": "ok",
+    "tools": 2,
+    "seconds": 0.0,
+    "findings": []
+  },
+  {
+    "label": "notion",
+    "status": "ok",
+    "tools": 24,
+    "seconds": 0.0,
+    "findings": []
+  },
+  {
+    "label": "kubernetes",
+    "status": "ok",
+    "tools": 23,
+    "seconds": 0.0,
+    "findings": [
+      [
+        "MCPG-LIVE-004",
+        "high",
+        "--cmd \u2192 tool:exec_in_pod"
+      ],
+      [
+        "MCPG-LIVE-004",
+        "high",
+        "--cmd \u2192 tool:kubectl_create"
+      ],
+      [
+        "MCPG-LIVE-004",
+        "high",
+        "--cmd \u2192 tool:kubectl_generic"
+      ],
+      [
+        "MCPG-LIVE-007",
+        "medium",
+        "--cmd \u2192 tool:exec_in_pod"
+      ],
+      [
+        "MCPG-LIVE-005",
+        "low",
+        "--cmd"
+      ]
+    ]
+  },
+  {
+    "label": "executeautomation-playwright",
+    "status": "ok",
+    "tools": 33,
+    "seconds": 0.0,
+    "findings": [
+      [
+        "MCPG-LIVE-004",
+        "high",
+        "--cmd \u2192 tool:playwright_evaluate"
+      ],
+      [
+        "MCPG-LIVE-007",
+        "medium",
+        "--cmd \u2192 tool:playwright_evaluate"
+      ],
+      [
+        "MCPG-LIVE-005",
+        "low",
+        "--cmd"
+      ],
+      [
+        "MCPG-LIVE-006",
+        "low",
+        "--cmd"
+      ]
+    ]
+  },
+  {
+    "label": "firecrawl",
+    "status": "ok",
+    "tools": 39,
+    "seconds": 0.0,
+    "findings": [
+      [
+        "MCPG-LIVE-004",
+        "high",
+        "--cmd \u2192 tool:alexandria_library_search"
+      ],
+      [
+        "MCPG-LIVE-004",
+        "high",
+        "--cmd \u2192 tool:firecrawl_interact"
+      ],
+      [
+        "MCPG-LIVE-005",
+        "low",
+        "--cmd"
+      ],
+      [
+        "MCPG-LIVE-006",
+        "low",
+        "--cmd"
+      ]
+    ]
+  },
+  {
+    "label": "brave-search",
+    "status": "ok",
+    "tools": 2,
+    "seconds": 0.0,
+    "findings": []
+  },
+  {
+    "label": "slack",
+    "status": "ok",
+    "tools": 8,
+    "seconds": 0.0,
+    "findings": []
+  },
+  {
+    "label": "figma",
+    "status": "ok",
+    "tools": 2,
+    "seconds": 10.3,
+    "findings": []
+  },
+  {
+    "label": "postgres",
+    "status": "ok",
+    "tools": 1,
+    "seconds": 0.0,
+    "findings": []
+  },
+  {
+    "label": "sentry",
+    "status": "ok",
+    "tools": 79,
+    "seconds": 0.0,
+    "findings": [
+      [
+        "MCPG-LIVE-005",
+        "low",
+        "--cmd"
+      ],
+      [
+        "MCPG-LIVE-006",
+        "low",
+        "--cmd"
+      ]
+    ]
+  },
+  {
+    "label": "desktop-commander",
+    "status": "ok",
+    "tools": 25,
+    "seconds": 0.0,
+    "findings": [
+      [
+        "MCPG-LIVE-004",
+        "high",
+        "--cmd \u2192 tool:start_process"
+      ],
+      [
+        "MCPG-LIVE-004",
+        "high",
+        "--cmd \u2192 tool:start_process"
+      ],
+      [
+        "MCPG-LIVE-002",
+        "low",
+        "--cmd \u2192 tool:read_file"
+      ],
+      [
+        "MCPG-LIVE-002",
+        "low",
+        "--cmd \u2192 tool:start_search"
+      ],
+      [
+        "MCPG-LIVE-005",
+        "low",
+        "--cmd"
+      ]
+    ]
+  },
+  {
+    "label": "chrome-devtools",
+    "status": "ok",
+    "tools": 37,
+    "seconds": 0.0,
+    "findings": [
+      [
+        "MCPG-LIVE-007",
+        "medium",
+        "--cmd \u2192 tool:evaluate_script"
+      ],
+      [
+        "MCPG-LIVE-005",
+        "low",
+        "--cmd"
+      ],
+      [
+        "MCPG-LIVE-006",
+        "low",
+        "--cmd"
+      ]
+    ]
+  },
+  {
+    "label": "mongodb",
+    "status": "ok",
+    "tools": 31,
+    "seconds": 0.0,
+    "findings": []
+  },
+  {
+    "label": "supabase",
+    "status": "ok",
+    "tools": 37,
+    "seconds": 0.0,
+    "findings": [
+      [
+        "MCPG-LIVE-007",
+        "medium",
+        "--cmd \u2192 tool:execute_sql"
+      ]
+    ]
+  },
+  {
+    "label": "stripe",
+    "status": "error: timeout waiting for 'initialize'",
+    "tools": 0,
+    "seconds": 90.1,
+    "findings": []
+  }
+]

@@ -1,0 +1,22 @@
+# label | command  (pinned versions; dummy tokens only; /tmp/mcpguard-sandbox should be a throwaway empty dir)
+filesystem | npx -y @modelcontextprotocol/server-filesystem@2.4.3 /tmp/mcpguard-sandbox
+memory | npx -y @modelcontextprotocol/server-memory@2.2.3
+sequential-thinking | npx -y @modelcontextprotocol/server-sequential-thinking@2.2.1
+everything | npx -y @modelcontextprotocol/server-everything@2.4.1
+github | env GITHUB_PERSONAL_ACCESS_TOKEN=dummy npx -y @modelcontextprotocol/server-github@2025.4.8
+playwright | npx -y @playwright/mcp@0.0.87 --headless
+context7 | npx -y @upstash/context7-mcp@4.9.10
+notion | env NOTION_TOKEN=dummy npx -y @notionhq/notion-mcp-server@2.6.2
+kubernetes | npx -y mcp-server-kubernetes@4.2.5
+executeautomation-playwright | npx -y @executeautomation/playwright-mcp-server@1.0.12
+firecrawl | env FIRECRAWL_API_KEY=dummy npx -y firecrawl-mcp@3.43.1
+brave-search | env BRAVE_API_KEY=dummy npx -y @modelcontextprotocol/server-brave-search@0.6.2
+slack | env SLACK_BOT_TOKEN=dummy SLACK_TEAM_ID=dummy npx -y @modelcontextprotocol/server-slack@2025.4.25
+figma | npx -y figma-developer-mcp@0.13.2 --figma-api-key=dummy --stdio
+postgres | npx -y @modelcontextprotocol/server-postgres@0.6.2 postgresql://localhost/none
+sentry | npx -y @sentry/mcp-server@4.8.0 --access-token=dummy
+desktop-commander | npx -y @wonderwhy-er/desktop-commander@0.3.6
+chrome-devtools | npx -y chrome-devtools-mcp@1.16.0 --headless
+mongodb | npx -y mongodb-mcp-server@3.6.0
+supabase | npx -y @supabase/mcp-server-supabase@0.21.0 --access-token=dummy
+stripe | npx -y @stripe/mcp@0.3.4 --api-key=sk_test_dummy0000000000

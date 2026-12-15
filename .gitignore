@@ -1,0 +1,9 @@
+node_modules/
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+build/
+corpus-work/
+*.sarif
+demo-report.html
