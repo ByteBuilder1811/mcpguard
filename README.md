@@ -142,11 +142,11 @@ flagged, because it *is* that surface. A missing flow finding means "not shown r
 | ID | Detects | OWASP |
 |---|---|---|
 | MCPG-POISON-001 / LIVE-001 | Instruction-like or invisible text in source or advertised metadata | LLM01 |
-| MCPG-LIVE-003 | A tool description that references another tool (shadowing) | LLM01 |
+| MCPG-LIVE-003 | A tool description that references another server's tool (cross-server shadowing) | LLM01 |
 | MCPG-INJ-001 | Tool *output* that carries agent-directed instructions (`--active`) | LLM01 |
 | MCPG-LIVE-004/007 | Free-form execution parameters, command-execution tools | LLM06 |
 | MCPG-LIVE-005/006 | Unconstrained path / URL parameters | LLM06 |
-| MCPG-FLOW-001..006 | Tool input provably reaches command exec, eval, deserialisation, paths, URLs, SQL (Python) | LLM05/06 |
+| MCPG-FLOW-001..006 | Tool input traced to command exec, eval, deserialisation (Python), paths, URLs, SQL (Python and TS/JS) | LLM05/06 |
 | MCPG-EXEC-001..005 | shell=True, os.system, eval/exec, child_process.exec | LLM05/06 |
 | MCPG-SEC-001 | Hardcoded secrets (AWS, GitHub, Slack, OpenAI-style, private keys) | LLM02 |
 | MCPG-CFG-001..007 | http endpoints, creds in URLs/env, shell launchers, pipe-to-shell, unpinned packages, broad FS scope | LLM02/03/06 |
